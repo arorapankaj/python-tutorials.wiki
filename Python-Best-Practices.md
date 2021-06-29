@@ -1,5 +1,31 @@
+
+***
+
 # Python Best Practices Guide
+
+***
+
 * [Style](https://github.com/arorapankaj/python-tutorials/wiki/_new#style)
+  * Code Lay-out
+    * Indentation
+    * Tabs or Spaces?
+    * Maximum Line Length
+    * Should a Line Break Before or After a Binary Operator?
+    * Blank Lines
+    * Source File Encoding
+    * Imports
+    * Module Level Dunder Names
+  * String Quotes
+  * When to Use Trailing Commas
+  * Comments
+    * Block Comments
+    * Inline Comments
+    * Documentation Strings
+  * Programming Recommendations
+    * Function Annotations
+    * Variable Annotations
+
+***
 
 ## Style
 Style best practices is inspired by the Python Official Style Guide i.e [PEP 8](http://www.python.org/dev/peps/pep-0008/). Many projects have their own coding style guidelines. In the event of any conflicts, such project-specific guides take precedence for that project.
