@@ -40,14 +40,18 @@ In particular: do not break backwards compatibility just to comply with this PEP
 
 Some good reasons to ignore a particular guideline:
 * When applying the guideline would make the code less readable, even for someone who is used to reading code that follows this PEP.
-* When the code needs to remain compatible with older versions of Python that don’t support the feature recommended by the style guide.
 * To be consistent with surrounding code that also breaks it (maybe for historic reasons) – although this is also an opportunity to clean up someone else’s mess.
+* Because the code in question predates the introduction of the guideline and there is no other reason to be modifying that code.
+* When the code needs to remain compatible with older versions of Python that don’t support the feature recommended by the style guide.
 
 ### Code lay-out
 #### Indentation
 Use 4 spaces per indentation level.
 
-TODO: Add code examples which follow this guideline and a few which don't.
+Continuation lines should align wrapped elements either vertically using Python’s implicit line joining inside parentheses, brackets and braces, or using a hanging indent 3. When using a hanging indent the following should be considered; there should be no arguments on the first line and further indentation should be used to clearly distinguish itself as a continuation line.
+
+Yes:
+> TODO: Add Code Example here
 
 The 4-space rule is optional for continuation lines. TODO: Add code example here as well.
 
