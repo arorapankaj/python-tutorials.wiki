@@ -5,16 +5,16 @@
 
 ***
 
-* [Style](https://github.com/arorapankaj/python-tutorials/wiki/_new#style)
-  * Code Lay-out
-    * Indentation
-    * Tabs or Spaces?
-    * Maximum Line Length
-    * Should a Line Break Before or After a Binary Operator?
-    * Blank Lines
-    * Source File Encoding
-    * Imports
-    * Module Level Dunder Names
+* [Style](https://github.com/arorapankaj/python-tutorials/wiki/Python-Best-Practices#style)
+  * [Code Lay-out](https://github.com/arorapankaj/python-tutorials/wiki/Python-Best-Practices#code-lay-out)
+    * [Indentation](https://github.com/arorapankaj/python-tutorials/wiki/Python-Best-Practices#indentation)
+    * [Tabs or Spaces?](https://github.com/arorapankaj/python-tutorials/wiki/Python-Best-Practices#tabs-or-spaces)
+    * [Maximum Line Length](https://github.com/arorapankaj/python-tutorials/wiki/Python-Best-Practices#maximum-line-length)
+    * [Should a Line Break Before or After a Binary Operator?](https://github.com/arorapankaj/python-tutorials/wiki/Python-Best-Practices#should-a-line-break-before-or-after-a-binary-operator)
+    * [Blank Lines](https://github.com/arorapankaj/python-tutorials/wiki/Python-Best-Practices#blank-lines)
+    * [Source File Encoding](https://github.com/arorapankaj/python-tutorials/wiki/Python-Best-Practices#source-file-encoding)
+    * [Imports](https://github.com/arorapankaj/python-tutorials/wiki/Python-Best-Practices#imports)
+    * [Module Level Dunder Names](https://github.com/arorapankaj/python-tutorials/wiki/Python-Best-Practices#module-level-dunder-names)
   * String Quotes
   * When to Use Trailing Commas
   * Comments
@@ -205,3 +205,22 @@ Module level "dunders" (i.e. names with two leading and two trailing underscores
 >
 > `import os`\
 > `import sys`
+
+## String Quotes
+
+## When to Use Trailing Commas
+
+## Comments
+
+### Block Comments
+
+### Inline Comments
+
+### Documentation Strings
+
+## Programming Recommendations
+
+### Function Annotations
+
+### Variable Annotations
+
